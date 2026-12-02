@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 22:20:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:20:18 +0000</lastBuildDate>
     <item>
       <title>なぜ『赤いスイートピー』の3人は、松田聖子に別れの歌を書いたのか？｜『瞳はダイアモンド』と、1位を争った自分の前作｜1983年</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -246,6 +246,7 @@ YouTube(動画版): https://youtu.be/ZIMfu8m0Qkw</itunes:summary>
       <pubDate>Tue, 01 Dec 2026 22:00:38 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa48_zimfu8m0qkw.mp3" length="23468243" type="audio/mpeg"/>
       <itunes:duration>32:35</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa48_zimfu8m0qkw.jpg?v=1796185218"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
