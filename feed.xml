@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 02 Dec 2026 22:20:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:20:43 +0000</lastBuildDate>
     <item>
       <title>なぜ大瀧詠一は、ビートルズを音頭にしたのか？｜金沢明子『イエロー・サブマリン音頭』「もっとこぶしを」と、メガホンを渡された3人｜1982年</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -248,6 +248,7 @@ YouTube(動画版): https://youtu.be/nnTdNGgKM8M</itunes:summary>
       <pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa49_nntdnggkm8m.mp3" length="23149444" type="audio/mpeg"/>
       <itunes:duration>32:09</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa49_nntdnggkm8m.jpg?v=1796271643"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
