@@ -58,9 +58,9 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 22:20:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:20:13 +0000</lastBuildDate>
     <item>
-      <title>なぜ杉真理は、自分の代表曲のCMで「事務所を辞めます」と言ったのか？｜『バカンスはいつも雨』と、大瀧詠一が選んだナイアガラ3人目｜1982年</title>
+      <title>英語のひと言を日本語に変えられたCMが、なぜ代表曲になったのか？｜杉真理『バカンスはいつも雨』1982年の衝突と、17週のロングヒット</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
 
 1982年の秋、赤い傘の少女が駅で誰かを待つチョコレートのCMに、1曲の歌が流れました。杉真理さんの『バカンスはいつも雨』。詞も曲も編曲も、杉さん本人です。ところが杉さんは2022年の対談で、このCMをめぐって「じゃあ、事務所を辞めます」と言った、と明かしています。
@@ -252,6 +252,7 @@ YouTube(動画版): https://youtu.be/xzYbJFNASkg</itunes:summary>
       <pubDate>Mon, 07 Dec 2026 22:00:28 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa54_xzybjfnaskg.mp3" length="29027936" type="audio/mpeg"/>
       <itunes:duration>40:19</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa54_xzybjfnaskg.jpg?v=1796703613"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
