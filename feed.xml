@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 09 Dec 2026 22:20:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:20:14 +0000</lastBuildDate>
     <item>
       <title>なぜ大瀧詠一は、12年ぶりにシングルを出したのか？｜『幸せな結末』と7年越しの依頼、放送2日前の完成｜1997年</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -260,6 +260,7 @@ YouTube(動画版): https://youtu.be/RxYH3tFdhDA</itunes:summary>
       <pubDate>Wed, 09 Dec 2026 22:00:28 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa55_rxyh3tfdhda.mp3" length="35506721" type="audio/mpeg"/>
       <itunes:duration>49:19</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa55_rxyh3tfdhda.jpg?v=1796876414"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
