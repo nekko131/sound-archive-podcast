@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 11 Dec 2026 22:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:20:15 +0000</lastBuildDate>
     <item>
       <title>なぜ松田聖子は「新人歌手」と間違えられたのか？｜1時間で仕上げたB面『SWEET MEMORIES』が、11週ぶりの1位を呼び戻すまで｜1983年</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -280,6 +280,7 @@ YouTube(動画版): https://youtu.be/UMkH3cY3yYg</itunes:summary>
       <pubDate>Fri, 11 Dec 2026 22:00:24 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa57_umkh3cy3yyg.mp3" length="30092791" type="audio/mpeg"/>
       <itunes:duration>41:47</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa57_umkh3cy3yyg.jpg?v=1797049215"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
