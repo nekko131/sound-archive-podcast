@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 22:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:20:16 +0000</lastBuildDate>
     <item>
       <title>なぜ佐野元春は、クリスマスの歌をレゲエにしたのか？｜『CHRISTMAS TIME IN BLUE』針を落としても聞こえない挨拶と、ニューヨークの冬｜1985年</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -276,6 +276,7 @@ YouTube(動画版): https://youtu.be/JB6OyKpKBuY</itunes:summary>
       <pubDate>Mon, 14 Dec 2026 22:00:35 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa60_jb6oykpkbuy.mp3" length="26222071" type="audio/mpeg"/>
       <itunes:duration>36:25</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa60_jb6oykpkbuy.jpg?v=1797308416"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
