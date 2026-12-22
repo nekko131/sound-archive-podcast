@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 22:20:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:20:13 +0000</lastBuildDate>
     <item>
       <title>坂本龍一『戦場のメリークリスマス』なぜ教会の鐘を避け、ワイングラスの音を選んだのか？｜1983年</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -216,6 +216,7 @@ YouTube(動画版): https://youtu.be/PKJ6arUelb8</itunes:summary>
       <pubDate>Mon, 21 Dec 2026 22:00:25 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa67_pkj6aruelb8.mp3" length="33232187" type="audio/mpeg"/>
       <itunes:duration>46:09</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa67_pkj6aruelb8.jpg?v=1797913213"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
