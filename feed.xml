@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 25 Dec 2026 22:20:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:20:15 +0000</lastBuildDate>
     <item>
       <title>新幹線で見た、明るい乗務員｜浜田省吾『悲しみは雪のように』と『愛という名のもとに』</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -206,6 +206,7 @@ YouTube(動画版): https://youtu.be/p1-riYBOrkA</itunes:summary>
       <pubDate>Fri, 25 Dec 2026 22:00:09 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa71_p1_riyborka.mp3" length="26582561" type="audio/mpeg"/>
       <itunes:duration>36:55</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa71_p1_riyborka.jpg?v=1798258815"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
