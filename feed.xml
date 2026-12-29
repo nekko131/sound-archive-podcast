@@ -58,7 +58,7 @@
     <itunes:category text="Music"><itunes:category text="Music History"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 29 Dec 2026 04:20:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:29:03 +0000</lastBuildDate>
     <item>
       <title>「良い曲ができた」デザイナーへ届いたカセットから150万枚超の盤へ｜浜田省吾『もうひとつの土曜日』41年の物語</title>
       <description>※この回の進行役と聞き手の声は、AI音声(Gemini TTS)で作っています。
@@ -212,6 +212,7 @@ YouTube(動画版): https://youtu.be/U9GViszuu-I</itunes:summary>
       <pubDate>Mon, 28 Dec 2026 22:00:19 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa74_u9gviszuu_i.mp3" length="30054862" type="audio/mpeg"/>
       <itunes:duration>41:44</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa74_u9gviszuu_i.jpg?v=1798522143"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -374,6 +375,7 @@ YouTube(動画版): https://youtu.be/VnTHCmeDDvs</itunes:summary>
       <pubDate>Sun, 27 Dec 2026 22:00:31 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa73_vnthcmeddvs.mp3" length="27899133" type="audio/mpeg"/>
       <itunes:duration>38:45</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa73_vnthcmeddvs.jpg?v=1798522141"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1205,6 +1207,7 @@ YouTube(動画版): https://youtu.be/h-gEmP5w5ZA</itunes:summary>
       <pubDate>Sat, 26 Dec 2026 22:00:02 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa72_h_gemp5w5za.mp3" length="30251407" type="audio/mpeg"/>
       <itunes:duration>42:00</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa72_h_gemp5w5za.jpg?v=1798522140"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1512,6 +1515,7 @@ YouTube(動画版): https://youtu.be/203BzwklqM0</itunes:summary>
       <pubDate>Wed, 23 Dec 2026 22:00:01 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa69_203bzwklqm0.mp3" length="30088403" type="audio/mpeg"/>
       <itunes:duration>41:47</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa69_203bzwklqm0.jpg?v=1798522139"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1662,6 +1666,7 @@ YouTube(動画版): https://youtu.be/MxhoiZDuH3I</itunes:summary>
       <pubDate>Tue, 22 Dec 2026 22:00:28 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa68_mxhoizduh3i.mp3" length="31218460" type="audio/mpeg"/>
       <itunes:duration>43:21</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa68_mxhoizduh3i.jpg?v=1798522138"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1824,7 +1829,7 @@ YouTube(動画版): https://youtu.be/p1-riYBOrkA</itunes:summary>
       <pubDate>Fri, 25 Dec 2026 22:00:09 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa71_p1_riyborka.mp3" length="26582561" type="audio/mpeg"/>
       <itunes:duration>36:55</itunes:duration>
-      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa71_p1_riyborka.jpg?v=1798258815"/>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa71_p1_riyborka.jpg?v=1798522127"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -2157,6 +2162,7 @@ YouTube(動画版): https://youtu.be/Dd1heJCRrvA</itunes:summary>
       <pubDate>Thu, 24 Dec 2026 22:00:36 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa70_dd1hejcrrva.mp3" length="29021353" type="audio/mpeg"/>
       <itunes:duration>40:18</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa70_dd1hejcrrva.jpg?v=1798522138"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -5906,6 +5912,7 @@ YouTube(動画版): https://youtu.be/-jzAPj3xYBM</itunes:summary>
       <pubDate>Sun, 20 Dec 2026 22:00:15 +0000</pubDate>
       <enclosure url="https://nekko131.github.io/sound-archive-podcast/episodes/sa66__jzapj3xybm.mp3" length="24786068" type="audio/mpeg"/>
       <itunes:duration>34:25</itunes:duration>
+      <itunes:image href="https://nekko131.github.io/sound-archive-podcast/art/sa66__jzapj3xybm.jpg?v=1798522135"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
